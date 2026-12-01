@@ -1,69 +1,53 @@
+# G.S.H Sports — Manual Testing Checklist
 
-# WhatsApp Order System - Testing Report
+Testing status: Not yet executed. All checks start as Pending.
 
-## 1. Testing Overview
+## Branding and navigation
 
-This document records the manual testing performed
-on the WhatsApp Order System.
-
-## 2. Product Catalogue Tests
-
-| Test | Expected Result | Status |
+| Test | Expected result | Status |
 |---|---|---|
-| Display products | Three products appear | Pending |
-| Product images | Images display correctly | Pending |
-| Search products | Matching products appear | Pending |
-| Category filtering | Correct category appears | Pending |
-| Empty search result | No products found | Pending |
+| Page title and brand | G.S.H Sports branding is visible | Pending |
+| Logo | Supplied G.S.H Sports logo loads without a broken image | Pending |
+| Navigation | Home, Catalogue, Collection and Contact links work | Pending |
+| Responsive header | Header remains usable on desktop and mobile | Pending |
 
-## 3. Shopping Cart Tests
+## Catalogue
 
-| Test | Expected Result | Status |
+| Test | Expected result | Status |
 |---|---|---|
-| Add product | Product added | Pending |
-| Increase quantity | Quantity increases | Pending |
-| Decrease quantity | Quantity decreases | Pending |
-| Remove product | Product removed | Pending |
-| Calculate total | Correct total displayed | Pending |
+| Initial catalogue | Clear empty-catalogue message appears | Pending |
+| Unrelated sample products | Body Lotion, Premium Coffee and Headphones are absent | Pending |
+| Category labels | Approved sports categories are visible | Pending |
+| Search control | Disabled while catalogue is empty | Pending |
 
-## 4. Local Storage Tests
+## Cart and checkout
 
-| Test | Expected Result | Status |
+| Test | Expected result | Status |
 |---|---|---|
-| Save cart | Cart stored in browser | Pending |
-| Refresh page | Cart restored | Pending |
-| Restore quantities | Quantities remain correct | Pending |
+| Initial cart | Empty cart and KSh 0 totals appear | Pending |
+| Empty checkout | WhatsApp checkout is disabled | Pending |
+| Delivery workflow | No delivery-location field or delivery wording appears | Pending |
+| Collection instructions | Shop collection in Garissa is stated | Pending |
+| Payment instructions | Cash/M-Pesa at shop and full payment before release are stated | Pending |
 
-## 5. Checkout Tests
+## WhatsApp configuration
 
-| Test | Expected Result | Status |
+| Test | Expected result | Status |
 |---|---|---|
-| Empty cart | Submission blocked | Pending |
-| Invalid phone | Validation error | Pending |
-| Valid customer details | Information accepted | Pending |
-| Order summary | Correct items and total | Pending |
+| Temporary number | `254795554992` is configurable in `js/app.js` | Pending |
+| Phone validation | Valid Kenyan mobile numbers are accepted; invalid numbers rejected | Pending |
+| Order message | When real products are later configured, message describes collection and does not claim order confirmation or stock reservation | Pending |
 
-## 6. WhatsApp Tests
+## Browser and safety checks
 
-| Test | Expected Result | Status |
+| Test | Expected result | Status |
 |---|---|---|
-| Open WhatsApp | Correct business conversation | Pending |
-| Customer details | Included in message | Pending |
-| Product details | Included in message | Pending |
-| Order total | Correct amount | Pending |
-| Additional instructions | Included when provided | Pending |
+| Local Storage | Invalid or obsolete cart entries do not create products | Pending |
+| Dynamic text | Product/customer values are inserted using text-safe DOM APIs | Pending |
+| Desktop layout | No horizontal overflow or clipped content | Pending |
+| Mobile layout | Content and controls remain readable and usable | Pending |
+| Console | No uncaught JavaScript errors during the checks | Pending |
 
-## 7. Responsive Design Tests
+## Final result
 
-| Screen | Expected Result | Status |
-|---|---|---|
-| Desktop | Layout displays correctly | Pending |
-| Tablet | Layout displays correctly | Pending |
-| Smartphone | Layout displays correctly | Pending |
-
-## 8. Final Testing Result
-
-Testing status: In progress.
-
-All test statuses should be updated only after
-the corresponding test has been performed.
+Not tested. Record browser, device, date and actual outcome before changing any status to Passed.
