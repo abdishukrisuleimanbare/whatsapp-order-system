@@ -1,329 +1,104 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Shop your favourite products and order directly through WhatsApp.">
-
-    <title>WhatsApp Store | Online Shopping</title>
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="G.S.H Sports in Garissa, Kenya. Sportswear and equipment catalogue coming soon.">
+  <meta name="theme-color" content="#173b2b">
+  <title>G.S.H Sports | Sportswear &amp; Equipment in Garissa</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
+  <header class="header">
+    <div class="container navbar">
+      <a href="#home" class="logo" aria-label="G.S.H Sports home">
+        <img class="logo-image" src="images/gsh-sports-logo.jpeg" alt="G.S.H Sports logo">
+        <span>G.S.H Sports</span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#products">Catalogue</a><a href="#collection">Collection</a><a href="#contact">Contact</a>
+      </nav>
+      <a href="#cart" class="cart-button">Cart <span id="cart-count">0</span></a>
+    </div>
+  </header>
 
-    <!-- HEADER -->
-    <header class="header">
-        <div class="container navbar">
-
-            <a href="#" class="logo">
-                <span class="logo-icon">W</span>
-                WhatsApp Store
-            </a>
-
-            <nav class="navigation">
-                <a href="#home">Home</a>
-                <a href="#products">Products</a>
-                <a href="#contact">Contact</a>
-            </nav>
-
-            <a href="#cart" class="cart-button">
-    🛒 Cart <span id="cart-count">0</span>
-</a>
-
-        </div>
-    </header>
-
-
-    <!-- HERO SECTION -->
+  <main>
     <section class="hero" id="home">
-        <div class="container hero-content">
-
-            <div class="hero-text">
-                <span class="welcome-label">
-                    WELCOME TO OUR STORE
-                </span>
-
-                <h1>
-                    Shop Easily.<br>
-                    Order Through <span>WhatsApp.</span>
-                </h1>
-
-                <p>
-                    Discover quality products at affordable prices.
-                    Select your favourite items and send your order
-                    directly to us through WhatsApp.
-                </p>
-
-                <a href="#products" class="primary-button">
-                    Explore Products →
-                </a>
-            </div>
-
-            <div class="hero-visual">
-                <div class="hero-circle">
-                    <span>🛍️</span>
-                </div>
-            </div>
-
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="welcome-label">WELCOME TO G.S.H SPORTS</span>
+          <h1>Gear up. <span>Play your best.</span></h1>
+          <p>Your sportswear and equipment shop in Garissa, Kenya. Our product catalogue is being prepared.</p>
+          <a href="#products" class="primary-button">Explore catalogue</a>
         </div>
+        <div class="hero-visual" aria-hidden="true"><div class="hero-circle">⚽</div></div>
+      </div>
     </section>
 
-    
-<!-- PRODUCTS SECTION -->
-<section class="products-section" id="products">
-
-    <div class="container">
-
+    <section class="products-section" id="products">
+      <div class="container">
         <div class="section-heading">
-            <span>OUR COLLECTION</span>
-            <h2>Explore Our Products</h2>
-            <p>Find something you love today.</p>
+          <span>G.S.H SPORTS COLLECTION</span>
+          <h2>Sportswear &amp; Equipment</h2>
+          <p>Product listings will appear here once the shop catalogue is ready.</p>
         </div>
-
-        <!-- PRODUCT SEARCH -->
         <div class="search-container">
-            <input
-                type="search"
-                id="product-search"
-                placeholder="Search for products..."
-                aria-label="Search products"
-            >
+          <label class="visually-hidden" for="product-search">Search products</label>
+          <input type="search" id="product-search" placeholder="Search the catalogue..." aria-label="Search products" disabled>
         </div>
-
-        <div class="category-filters" id="category-filters">
-
-    <button type="button"
-        class="category-filter active"
-        data-category="All">
-        All Products
-    </button>
-
-    <button type="button"
-        class="category-filter"
-        data-category="Beauty">
-        Beauty
-    </button>
-
-    <button type="button"
-        class="category-filter"
-        data-category="Food">
-        Food
-    </button>
-
-    <button type="button"
-        class="category-filter"
-        data-category="Electronics">
-        Electronics
-    </button>
-
-</div>
-
-        <!-- PRODUCTS WILL BE DISPLAYED HERE -->
-        <div class="product-grid" id="product-grid">
-            <p>Loading products...</p>
+        <div class="category-filters" id="category-filters" aria-label="Product categories">
+          <button type="button" class="category-filter active" data-category="All" aria-pressed="true">All</button>
+          <button type="button" class="category-filter" data-category="Football Boots" aria-pressed="false">Football Boots</button>
+          <button type="button" class="category-filter" data-category="Football Jerseys" aria-pressed="false">Football Jerseys</button>
+          <button type="button" class="category-filter" data-category="Footballs" aria-pressed="false">Footballs</button>
+          <button type="button" class="category-filter" data-category="Sportswear" aria-pressed="false">Sportswear</button>
+          <button type="button" class="category-filter" data-category="Goalkeeper Equipment" aria-pressed="false">Goalkeeper Equipment</button>
+          <button type="button" class="category-filter" data-category="Training Equipment" aria-pressed="false">Training Equipment</button>
+          <button type="button" class="category-filter" data-category="Sports Accessories" aria-pressed="false">Sports Accessories</button>
         </div>
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <p class="empty-products">Our product catalogue is coming soon. Please check back later.</p>
+        </div>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-
-
-    <!-- CART SECTION -->
     <section class="cart-section" id="cart">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <span>YOUR SELECTION</span>
-                <h2>Shopping Cart</h2>
-            </div>
-
-            <div id="cart-items">
-                <p class="empty-cart">
-                    Your shopping cart is currently empty.
-                </p>
-            </div>
-
-            <div class="cart-total">
-                <h3>Total:</h3>
-                <strong id="cart-total">KSh 0</strong>
-            </div>
-
-<div class="checkout-navigation">
-    <a href="#checkout" class="primary-button">
-        Proceed to Checkout →
-    </a>
-</div>
-
-        </div>
-
+      <div class="container">
+        <div class="section-heading"><span>YOUR SELECTION</span><h2>Shopping Cart</h2></div>
+        <div id="cart-items"><p class="empty-cart">Your shopping cart is currently empty.</p></div>
+        <div class="cart-total"><h3>Total:</h3><strong id="cart-total">KSh 0</strong></div>
+        <div class="checkout-navigation"><a href="#checkout" class="primary-button">Continue to checkout</a></div>
+      </div>
     </section>
 
-
-<!-- CHECKOUT SECTION -->
-<section class="checkout-section" id="checkout">
-
-    <div class="container">
-
-        <div class="section-heading">
-            <span>ALMOST THERE</span>
-            <h2>Complete Your Order</h2>
-            <p>Enter your details to order directly through WhatsApp.</p>
-        </div>
-
+    <section class="checkout-section" id="checkout">
+      <div class="container">
+        <div class="section-heading"><span>SHOP COLLECTION</span><h2>Prepare Your Order</h2><p>Orders are collected from the G.S.H Sports shop in Garissa.</p></div>
         <div class="checkout-layout">
-
-            <!-- CUSTOMER FORM -->
-            <div class="checkout-form-container">
-
-                <h3>Customer Information</h3>
-
-                <form id="checkout-form">
-
-                    <div class="form-group">
-                        <label for="customer-name">
-                            Full Name
-                        </label>
-
-                        <input
-                            type="text"
-                            id="customer-name"
-                            name="customerName"
-                            placeholder="Enter your full name"
-                            minlength="2"
-                            maxlength="80"
-                            autocomplete="name"
-                            required
-                        >
-                    </div>
-
-                    <div class="form-group">
-                        <label for="customer-phone">
-                            Phone Number
-                        </label>
-
-                        <input
-                            type="tel"
-                            id="customer-phone"
-                            name="customerPhone"
-                            placeholder="0712345678"
-                            autocomplete="tel"
-                            maxlength="13"
-                            pattern="(?:0[17][0-9]{8}|254[17][0-9]{8})"
-                            title="Enter a valid Kenyan mobile number, e.g. 0712345678 or 254712345678."
-                            required
-                        >
-                    </div>
-
-                    <div class="form-group">
-                        <label for="delivery-location">
-                            Delivery Location
-                        </label>
-
-                        <input
-                            type="text"
-                            id="delivery-location"
-                            name="deliveryLocation"
-                            placeholder="e.g. Garissa Town"
-                            minlength="2"
-                            maxlength="150"
-                            autocomplete="street-address"
-                            required
-                        >
-                    </div>
-
-                    <div class="form-group">
-                        <label for="order-notes">
-                            Additional Instructions (Optional)
-                        </label>
-
-                        <textarea
-                            id="order-notes"
-                            name="orderNotes"
-                            placeholder="Any special instructions?"
-                            rows="4"
-                            maxlength="500"
-                        ></textarea>
-                    </div>
-
-                    <button
-                        type="submit"
-                        class="whatsapp-button"
-                        id="whatsapp-order-button"
-                    >
-                        💬 Order via WhatsApp
-                    </button>
-
-                    <p class="checkout-notice">
-                        Your WhatsApp application will open with
-                        your order details ready to send.
-                    </p>
-
-                </form>
-
-            </div>
-
-
-            <!-- ORDER SUMMARY -->
-            <div class="checkout-summary">
-
-                <h3>Order Summary</h3>
-
-                <div id="checkout-items">
-                    <p>Your order is currently empty.</p>
-                </div>
-
-                <div class="summary-total">
-                    <span>Total Amount</span>
-
-                    <strong id="checkout-total">
-                        KSh 0
-                    </strong>
-                </div>
-
-            </div>
-
+          <div class="checkout-form-container">
+            <h3>Customer Information</h3>
+            <form id="checkout-form">
+              <div class="form-group"><label for="customer-name">Full Name</label><input type="text" id="customer-name" name="customerName" minlength="2" maxlength="80" autocomplete="name" required></div>
+              <div class="form-group"><label for="customer-phone">Kenyan Mobile Number</label><input type="tel" id="customer-phone" name="customerPhone" placeholder="0712345678" autocomplete="tel" maxlength="12" pattern="(?:0[17][0-9]{8}|254[17][0-9]{8})" title="Enter a valid Kenyan mobile number." required></div>
+              <div class="form-group"><label for="order-notes">Additional Notes (Optional)</label><textarea id="order-notes" name="orderNotes" rows="4" maxlength="500"></textarea></div>
+              <button type="submit" class="whatsapp-button" id="whatsapp-order-button" disabled>Order via WhatsApp</button>
+              <p class="checkout-notice">WhatsApp checkout will be available when products are added to the catalogue. Payment is made at the shop by cash or M-Pesa. Full payment is required before goods are released.</p>
+            </form>
+          </div>
+          <aside class="checkout-summary">
+            <h3>Order Summary</h3><div id="checkout-items"><p>Your order is currently empty.</p></div>
+            <div class="summary-total"><span>Total Amount</span><strong id="checkout-total">KSh 0</strong></div>
+            <p class="collection-note" id="collection">Collection: G.S.H Sports shop, Garissa.</p>
+          </aside>
         </div>
-
-    </div>
-
-</section>
-
-
-    <!-- CONTACT SECTION -->
-    <section class="contact-section" id="contact">
-
-        <div class="container">
-            <h2>Need Help?</h2>
-
-            <p>
-                Contact our business for product enquiries
-                and order assistance.
-            </p>
-
-            <p class="contact-details">
-                WhatsApp: Business contact coming soon
-            </p>
-        </div>
-
+      </div>
     </section>
 
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <p>
-                © 2026 WhatsApp Store.
-                All rights reserved.
-            </p>
-        </div>
-    </footer>
-
-
-    <script src="js/app.js"></script>
-
+    <section class="contact-section" id="contact">
+      <div class="container"><h2>Contact G.S.H Sports</h2><p>Visit our shop in Garissa for collection and payment. Our WhatsApp contact is available for order enquiries.</p><p class="contact-details">WhatsApp: +254 795 554 992 (temporary contact number)</p></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><p>&copy; 2026 G.S.H Sports. All rights reserved.</p></div></footer>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
