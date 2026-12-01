@@ -984,3 +984,16 @@ img {
     }
 
 }
+
+/* G.S.H Sports brand and empty-catalogue refinements */
+.logo-image { width: 62px; height: 62px; object-fit: contain; display: block; }
+.logo { color: #173b2b; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.category-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 auto 30px; }
+.category-filter { border: 1px solid #dce5de; background: #fff; color: #40534a; border-radius: 999px; padding: 9px 15px; cursor: pointer; font: inherit; }
+.category-filter.active, .category-filter:hover { background: #173b2b; border-color: #173b2b; color: #fff; }
+.empty-products { grid-column: 1 / -1; width: 100%; text-align: center; padding: 42px 20px; color: #64736a; background: #f7faf8; border: 1px dashed #cbd8ce; border-radius: 12px; }
+.whatsapp-button:disabled { opacity: .55; cursor: not-allowed; }
+.collection-note { margin-top: 20px; color: #64736a; font-size: 14px; }
+.checkout-notice { line-height: 1.6; }
+@media (max-width: 480px) { .logo-image { width: 48px; height: 48px; } .category-filter { font-size: 13px; } }
